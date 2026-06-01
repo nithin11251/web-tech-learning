@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>HTML | Media</title>
+</head>
+<body>
+    <h1 align="center">HTML MEDIA</h1> <hr color="brown">
+    <video src="https://www.pexels.com/download/video/18295464/" width="70%" muted
+    controls loop></video>
+    <script>
+        const myVid = document.querySelector("video")
+        myVid.onmouseenter = () =>{
+            myVid.play()
+        }
+        myVid.onmouseleave = () =>{
+            myVid.pause()
+        }
+    </script>
+    <h2> Inserting Audio</h2>
+    <audio src="C:\Users\Admin\Downloads\mixkit-campfire-night-wind-1736.WAV" controls muted loop
+    style="width:100%;">
+File Format Not Supported</audio>
+    
+</body>
+</html>
+
+
+<!-- Attribute
+1) src - Specifies the URL of the video file.
+2) Controls - Specifies that video controls should be displayed (such as play, pause, and volume).
+3) autoplay - Specifies that the video will start playing as soon as it is ready.
+4) muted - Specifies that the audio output of the video should be muted.
+5) loop - Specifies that the video will start over again, every time it is finished.
+6) height : width - Specifies the height and width of the video player. -->

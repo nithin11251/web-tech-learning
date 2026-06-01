@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Radio Button Example -->
+     <p>Choose Your Domain: </p>
+     <input type="radio" name="domain" id="plan"><label for="plan">Planning</label>
+     <input type="radio" name="domain" id="r&d"><label for="r&d">Research and Devlopment</label>
+     <input type="radio" name="domain" id="sd"><label for="sd">Software Devlopment</label><br>
+     <input type="radio" name="domain" id="st"><label for="st">Software Testing</label>
+     <input type="radio" name="domain" id="dev"><label for="dev">Devops</label>
+     <input type="radio"  name="domain" id="ts"><label for="ts">Tech Support</label>
+     <hr>
+
+     <!-- Check Box -->
+      <p> Choose the Skills: </p>
+      <input type="checkbox" name="" id="java"><label for="java">Java</label><br>
+      <input type="checkbox" name="" id="python"><label for="python">Python</label><br>
+      <input type="checkbox" name="" id="Html"><label for="html">HTML</label><br>
+      <hr>
+
+      <!-- Creating dropdown menu -->
+       <p> Select your state: </p>
+       <select name="" >
+        <option value="" hidden>--- Choose Here ---</option>
+        <option value="Karnataka">Karnataka</option>
+        <option value="Andrapradesh" selected>Andrapradesh</option>
+        <option value="Tamilnadu">Tamilnadu</option>
+        <option value="Bihar">Bihar</option>
+        <option value="Assam">Assam</option>
+
+       </select>
+       <hr>
+
+       <p> Select your state: </p>
+       <select name="" id="states">
+        <option value="" hidden>--- choose state ---</option>
+       </select>
+       <script>
+        const allstates = ["Karnataka", "Andrapradesh", "Tamilnadu", "Bihar", "Assam"];
+        allstates.sort().forEach(state =>document.getElementById("states").
+        innerHTML += `<option value=${state}>${state}</option>` )
+       </script>    
+       <hr>
+
+
+    <!-- Text Area -->
+
+    <label for=""> write your feedback here</label>
+     <textarea name="" id="" cols="30" rows="10" maxlength="20" 
+     style="resize: none;"></textarea>
+     <hr>
+
+    <!-- Creating Button -->
+     <input type="button" value="Button">
+     <input type="submit" value="Submit">
+     <input type="reset" value="Reset">
+    
+     <button type="">Button</button>
+</body>
+</html>

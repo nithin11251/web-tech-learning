@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- /input -->
+     <!-- label -->
+      <label for="user">Enter Username: </label>
+     <input type="text" 
+     placeholder="username" 
+     id="user" 
+     maxlength="10" 
+     minlength="8" 
+     pattern="[a-zA-Z0-9|@]" 
+     title="Username must contain a-z, 0-9 and @" />
+     <script>
+        const userElement = document.gerElementById("user");
+        userElement.oninput = () =>{
+            <!-- console.log(userElement); -->
+            console.log(userElement.value);
+        };
+     </script>
+          <br /><br />
+    <p> Enabling / Disabling input field</p>
+    <input type="radio" name="payment" id="" /><label for="">COD</label>
+    <input type="radio" name="payment" id="upi" />UPI <br />
+    <input type="text" name="" id="inp" placeholder="UPI id" disabled />
+    <script>
+        const inpEle=document.getElementById("inp");
+        const UPI_Ele=document.getElementById("upi");
+        UPI_Ele.onclick = () => {
+            if(UPI_Ele.checked){
+                inEle.removeAttribute("disabled");
+            }
+            else{
+                inpEle.setAttribute("disabled", "true");
+            }
+        };
+        
+
+    </script>
+
+    </body>
+</html>
